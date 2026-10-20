@@ -67,9 +67,9 @@ A ProofBundle™ is the answer to the question every buyer, auditor, and regulat
 
 **NIST Beacon Pulse** - a cryptographically signed random value published every 60 seconds by the National Institute of Standards and Technology at beacon.nist.gov. Used as the pre-execution commitment anchor.
 
-**ProofRegister™** - the canonical public append-only ledger of ProofBundle™ records operated by Craig Ellrod at proofregister.com.
+**ProofRegister™** - the canonical public append-only ledger of ProofBundle™ records operated by Craig Thomas Ellrod at proofregister.com.
 
-**ProofStamp™** - the certification mark issued by Craig Ellrod attesting that a ProofBundle™ was independently reviewed and the product or agent behind it meets the Proof Protocol™ certification criteria.
+**ProofStamp™** - the certification mark issued by Craig Thomas Ellrod attesting that a ProofBundle™ was independently reviewed and the product or agent behind it meets the Proof Protocol™ certification criteria.
 
 **Root Hash** - the SHA-256 hash of the final receipt in a chain. Serves as the cryptographic fingerprint of the complete evidence chain.
 
@@ -232,7 +232,7 @@ populated by ProofRegister™ upon successful submission:
 
 ### 5.2 proofstamp.json
 
-Populated by Craig Ellrod upon ProofStamp™ authorization:
+Populated by Craig Thomas Ellrod upon ProofStamp™ authorization:
 
 ```json
 {
@@ -259,9 +259,9 @@ Any party can verify a ProofBundle™ independently with no external service:
 4. Confirm `verifier.root_hash` matches the root hash in `proofregister.json` if present
 5. Retrieve the NIST Beacon pulse at `proof_protocol.nist_pulse.pulse_uri` and confirm it matches `nist-pulse.json`
 6. Confirm `witness.json` discloses a witness satisfying both eligibility gates of PP-SPEC-005 Section 2
-7. If `proofstamp.json` is present, verify the authorization signature against the Craig Ellrod published public key at proofstamp.io
+7. If `proofstamp.json` is present, verify the authorization signature against the issuer's published public key at proofstamp.io
 
-Steps 1-6 require no network call if the bundle is self-contained. Step 7 requires the Craig Ellrod public key which is published at proofstamp.io.
+Steps 1-6 require no network call if the bundle is self-contained. Step 7 requires the issuer public key which is published at proofstamp.io.
 
 ---
 
@@ -279,7 +279,7 @@ Receipt validity is independent of ProofRegister™. A ProofBundle™ verifies o
 
 ## 8. ProofRegister™ Anchoring
 
-ProofRegister™ (proofregister.com) is the canonical public append-only ledger of ProofBundle™ records operated by Craig Ellrod.
+ProofRegister™ (proofregister.com) is the canonical public append-only ledger of ProofBundle™ records operated by Craig Thomas Ellrod.
 
 Submitting a ProofBundle™ to ProofRegister™:
 - Creates a permanent dated public record
@@ -295,11 +295,11 @@ Enterprise deployments running ProofServer may anchor internal bundles to ProofR
 
 ## 9. ProofStamp™ Authorization
 
-ProofStamp™ is a certification mark owned by Craig Thomas Ellrod. (Craig Ellrod). It is not software. It cannot be forked or replicated.
+ProofStamp™ is a certification mark owned by Craig Thomas Ellrod. It is not software. It cannot be forked or replicated.
 
 ProofStamp™ certification requires:
 1. A valid ProofBundle™ submitted to ProofRegister™
-2. Independent review of the methodology by Craig Ellrod
+2. Independent review of the methodology by Craig Thomas Ellrod
 3. Confirmation that the witness requirement is satisfied
 4. Confirmation that the benchmark meets PP-SPEC-003 conformance requirements
 5. Issuance of a ProofStamp™ authorization token
@@ -337,7 +337,7 @@ A ProofBundle™ that fails any of these requirements is not conformant regardle
 
 ## 12. Authors
 
-Craig Ellrod  
+Craig Thomas Ellrod  
 Castle Rock, Colorado  
 2026-07-13
 
@@ -345,4 +345,4 @@ Castle Rock, Colorado
 
 ---
 
-*Apache License 2.0 - Attribution to Craig Ellrod required.*
+*Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*
