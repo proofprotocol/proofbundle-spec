@@ -4,7 +4,7 @@
 **Version:** 0.1 - Draft  
 **Status:** Draft  
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
-**Maintained by:** Proof Economy™ Standards Alliance (PESA)  
+**Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol/proofbundle-spec  
 **Published:** 2026-07-13  
 
@@ -20,7 +20,7 @@ A ProofBundle™ is not a receipt. A receipt proves an action was observed. A Pr
 
 ## Status of This Document
 
-This document is a draft specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Craig Thomas Ellrod and the Proof Economy™ Standards Alliance (PESA).
+This document is a draft specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Craig Thomas Ellrod.
 
 ---
 
