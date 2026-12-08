@@ -5,7 +5,7 @@
 **Document ID:** PP-SPEC-003  
 **Version:** 0.1 - Draft  
 **Status:** Draft  
-**License:** Proof Protocol License 1.1; text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). See LICENSE.md.
+**License:** CC BY 4.0. See LICENSE.md.
 **Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol/proofbundle-spec  
 **Published:** 2026-07-13  
@@ -27,7 +27,7 @@ A ProofBundle™ is not a receipt. A receipt proves an action was observed. A Pr
 
 ## Status of This Document
 
-This document is a draft specification of the Proof Protocol™. It is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0); earlier releases were released under the Apache License 2.0. You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Craig Thomas Ellrod.
+This document is a draft specification of the Proof Protocol™. It is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Craig Thomas Ellrod.
 
 ---
 
